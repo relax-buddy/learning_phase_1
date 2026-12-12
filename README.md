@@ -1,2 +1,2 @@
-# this is my first class of gitHub.
+this is my first class of gitHub.
 
