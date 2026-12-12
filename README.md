@@ -6,6 +6,6 @@
 # this is my first practice class of git on git hub.
 ## my goals
 
--learn GitHub
--practice 
--build project
+# -learn GitHub
+# -practice 
+# -build project
